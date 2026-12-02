@@ -16,4 +16,4 @@ This Python server is for workspace preview only. Production is configured as a 
 
 Use Replit's Publishing tool to publish. Publishing configuration alone does not make the site live.
 
-The imported JavaScript currently redirects to `www.google.com` plus the URL fragment. Because the destination has no URL scheme, browsers treat it as a local path and show a 404. The browser preview confirmed this behavior. Confirm the intended destination before changing the imported file or publishing.
+The imported JavaScript currently redirects to `www.google.com` plus the URL fragment. Because the destination has no URL scheme, browsers treat it as a local path and show a 404. The browser preview confirmed this behavior. The user explicitly chose to keep the file unchanged and publish this version despite the existing error.
